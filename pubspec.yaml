@@ -1,0 +1,22 @@
+name: zebra_print_utility
+description: A Flutter library for generating ZPL scripts for Zebra printers.
+version: 1.0.0
+homepage: https://example.com
+repository: https://example.com/zebra_print_utility
+
+environment:
+  sdk: '>=2.18.1 <3.0.0'
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image: ^3.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+# The following section is specific to Flutter packages.
+flutter: null
